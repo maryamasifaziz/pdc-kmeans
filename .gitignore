@@ -11,6 +11,5 @@ kmeans_hybrid_sched
 c_*.txt
 
 # Editor / tool settings
-.claude/
 .vscode/
 __pycache__/
