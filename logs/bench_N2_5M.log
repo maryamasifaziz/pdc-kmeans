@@ -1,0 +1,35 @@
+data=data_2_5M.bin K=64 iters=20 physical cores=10 repeats=3 -> results.csv
+  seq            run 1:   30.277 s
+  seq            run 2:   30.510 s
+  seq            run 3:   31.889 s
+  P=1 T=1        run 1:   30.984 s
+  P=1 T=1        run 2:   30.644 s
+  P=1 T=1        run 3:   29.801 s
+  P=1 T=2        run 1:   15.442 s
+  P=1 T=2        run 2:   15.526 s
+  P=1 T=2        run 3:   15.481 s
+  P=1 T=4        run 1:    8.563 s
+  P=1 T=4        run 2:    8.627 s
+  P=1 T=4        run 3:    9.100 s
+  P=1 T=8        run 1:    6.724 s
+  P=1 T=8        run 2:    6.820 s
+  P=1 T=8        run 3:    6.930 s
+  P=2 T=1        run 1:   15.478 s
+  P=2 T=1        run 2:   15.239 s
+  P=2 T=1        run 3:   15.508 s
+  P=2 T=2        run 1:    8.635 s
+  P=2 T=2        run 2:    9.433 s
+  P=2 T=2        run 3:   10.144 s
+  P=2 T=4        run 1:    6.962 s
+  P=2 T=4        run 2:    6.977 s
+  P=2 T=4        run 3:    7.374 s
+  P=4 T=1        run 1:    9.096 s
+  P=4 T=1        run 2:    8.998 s
+  P=4 T=1        run 3:    9.029 s
+  P=4 T=2        run 1:    6.993 s
+  P=4 T=2        run 2:    6.825 s
+  P=4 T=2        run 3:    6.920 s
+  P=8 T=1        run 1:    7.033 s
+  P=8 T=1        run 2:    7.137 s
+  P=8 T=1        run 3:    7.419 s
+done. Next: python3 plot.py results.csv graphs

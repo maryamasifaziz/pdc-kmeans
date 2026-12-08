@@ -1,0 +1,16 @@
+# Datasets (regenerate with gen_data, see README)
+*.bin
+
+# Compiled programs
+gen_data
+kmeans_seq
+kmeans_hybrid
+kmeans_hybrid_sched
+
+# Centroid files written by the quick test
+c_*.txt
+
+# Editor / tool settings
+.claude/
+.vscode/
+__pycache__/
